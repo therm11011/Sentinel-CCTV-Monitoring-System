@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+apps/core-api/vendor/
+.venv/
+
+# Build and generated output
+dist/
+*.tsbuildinfo
+apps/react-admin/src/main.js
+apps/vue-operator/src/App.vue.js
+apps/vue-operator/src/components/HlsPlayer.vue.js
+apps/vue-operator/src/main.js
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+infra/go2rtc/go2rtc.local.yaml
+
+# Downloaded binaries and runtime data
+infra/go2rtc/bin/
+/storage/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
