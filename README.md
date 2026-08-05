@@ -1,4 +1,4 @@
-# Sentinel CCTV Dashboard Boilerplate
+# Sentinel CCTV Monitoring System
 
 A multi-service CCTV operations starter with a Laravel 13 core API, FastAPI stream/analysis gateway, Vue 3 operator wall, React incident console, and Tailwind CSS 4.
 
